@@ -8,14 +8,14 @@ public class Principal {
 		// TODO Auto-generated method stub
 		
 		Scanner teclado= new Scanner(System.in);
-		Persona p1= new Persona("56023475T", "Enrique", "Diaz", 777443829); 
+		Persona p= new Persona("56023475T", "Enrique", "Diaz", 777443829); 
 		Persona p2= new Persona(); 
 		Persona p3= new Persona();
 		
 		ArrayList<Persona> personas = new ArrayList<Persona>(); 
 		Agenda agenda= new Agenda(personas);  
 		
-		personas.add(p1); 
+		personas.add(p); 
 		int menu; 
 		
 		do {
