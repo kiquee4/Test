@@ -2,6 +2,8 @@ package com.iesinfanta;
 
 public class Persona {
 	
+	/*primer comentario para commitear*/ 
+	
 	private String dni; 
 	private String nombre; 
 	private String apellido; 
