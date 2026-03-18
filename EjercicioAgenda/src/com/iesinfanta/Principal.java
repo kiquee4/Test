@@ -6,7 +6,9 @@ public class Principal {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
+
 		//comentario para generar conflicto
+		//comentario para rama
 		Scanner teclado= new Scanner(System.in);
 		Persona p= new Persona("56023475T", "Enrique", "Diaz", 777443829); 
 		Persona p2= new Persona(); 
